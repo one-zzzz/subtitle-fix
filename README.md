@@ -32,17 +32,10 @@ The original file is never changed.
 
 ## Install
 
-**Claude Code, as a plugin:**
+**Claude Code:** run this, then start a new session.
 
 ```
-/plugin marketplace add one-zzzz/claude-skills
-/plugin install subtitle-fix@one-zzzz-skills
-```
-
-**Claude Code, by hand:**
-
-```
-git clone https://github.com/one-zzzz/subtitle-fix ~/.claude/skills/subtitle-fix
+git clone https://github.com/one-zzzz/subtitle-fix "$HOME/.claude/skills/subtitle-fix"
 ```
 
 **Claude app:** download this repository as a zip and upload it where you manage your skills.
