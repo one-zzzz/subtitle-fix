@@ -38,9 +38,16 @@ The original file is never changed.
 git clone https://github.com/one-zzzz/subtitle-fix "$HOME/.claude/skills/subtitle-fix"
 ```
 
-**Claude app:** download this repository as a zip and upload it where you manage your skills.
+**Claude app:** download [subtitle-fix.zip](https://github.com/one-zzzz/subtitle-fix/releases/latest/download/subtitle-fix.zip) and upload it where you manage your skills.
 
 It needs Python 3.10 or newer, and no other packages.
+
+## More skills
+
+- [tidy-folder](https://github.com/one-zzzz/tidy-folder): sort a messy folder, with a plan first and an undo
+- [repo-privacy-check](https://github.com/one-zzzz/repo-privacy-check): find leaked keys and emails in a git repository
+- [pixel-avatar](https://github.com/one-zzzz/pixel-avatar): draw pixel-art profile pictures
+- [find-an-issue](https://github.com/one-zzzz/find-an-issue): find open source issues nobody has taken
 
 ## Tests
 
